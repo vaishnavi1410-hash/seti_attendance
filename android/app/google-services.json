@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812641901940",
+    "project_id": "seti-attendance",
+    "storage_bucket": "seti-attendance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812641901940:android:93218bf59e83f75e8ce021",
+        "android_client_info": {
+          "package_name": "com.example.seti_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrqxKTTuOly6nyT4aT1jaY4UZuEmd9muQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
